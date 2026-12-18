@@ -9,6 +9,24 @@ export default function Experience() {
       <div className="grid md:grid-cols-3 gap-6">
         <GradientCard index={0}>
           <div className="flex flex-col h-full">
+            <h3 className="text-xl font-bold mb-3 text-white">AI/ML Intern</h3>
+            <p className="text-cyan-400 text-xs font-bold uppercase tracking-widest mb-4">Code Trade GrowthLab</p>
+            <p className="text-sm leading-relaxed mb-6 text-slate-300">Worked on backend development, API design, and reliability improvements.</p>
+            <p className="text-[10px] mt-auto font-bold uppercase tracking-widest text-slate-500">Nov 2026 — Present • Ahmedabad</p>
+          </div>
+        </GradientCard>
+        
+        <GradientCard index={0}>
+          <div className="flex flex-col h-full">
+            <h3 className="text-xl font-bold mb-3 text-white">Java Development Intern</h3>
+            <p className="text-cyan-400 text-xs font-bold uppercase tracking-widest mb-4">Infyntrek Systemes</p>
+            <p className="text-sm leading-relaxed mb-6 text-slate-300">Worked  as a team leader and developed three web applications for three different industries.</p>
+            <p className="text-[10px] mt-auto font-bold uppercase tracking-widest text-slate-500">Feb 2026 — May 2026 • Remote</p>
+          </div>
+        </GradientCard>
+        
+        <GradientCard index={0}>
+          <div className="flex flex-col h-full">
             <h3 className="text-xl font-bold mb-3 text-white">Software Development Intern</h3>
             <p className="text-cyan-400 text-xs font-bold uppercase tracking-widest mb-4">Bluestock Fintech</p>
             <p className="text-sm leading-relaxed mb-6 text-slate-300">Worked on backend development, API design, and reliability improvements.</p>
